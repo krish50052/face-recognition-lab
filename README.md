@@ -1,3 +1,11 @@
+## Browser edition
+
+[Open Face Recognition Lab](https://face-recognition-lab.vercel.app/) · [Browser source](web/)
+
+Explore grayscale preprocessing in the browser. The Java project includes the eigenface recognition code.
+
+---
+
 # Face Recognition System
 
 [![Build Status](https://github.com/prasadus92/face-recognition/actions/workflows/build.yml/badge.svg)](https://github.com/prasadus92/face-recognition/actions/workflows/build.yml)

@@ -1,8 +1,16 @@
+# Face Recognition Lab
+
+[Live demo](https://face-recognition-lab.vercel.app/) · [Portfolio](https://krishchoure.vercel.app/) · [GitHub profile](https://github.com/krish50052)
+
+A Java eigenface project with a browser demonstration of grayscale conversion, contrast and PNG export.
+
+**Built with** Java · Canvas · JavaScript
+
 ## Browser edition
 
-[Open Face Recognition Lab](https://face-recognition-lab.vercel.app/) · [Browser source](web/)
+This project explores eigenfaces in Java. The companion browser demo focuses on one step in preparing an image for analysis. Visitors can convert a photo to grayscale, adjust contrast and export a PNG. The image stays on the device, and the demo does not identify people.
 
-Explore grayscale preprocessing in the browser. The Java project includes the eigenface recognition code.
+Open [web/index.html](web/index.html) to try the demo locally. Vercel publishes only the [web](web/) directory.
 
 ---
 

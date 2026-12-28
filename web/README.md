@@ -6,4 +6,4 @@ The browser tool demonstrates local luminance conversion and contrast. It saves 
 
 Open index.html in a browser or serve this folder with a static web server. No build or API key is required.
 
-Created by [Krrish Choure](https://krrish-choure.vercel.app/).
+Created by [Krrish Choure](https://krishchoure.vercel.app/).
